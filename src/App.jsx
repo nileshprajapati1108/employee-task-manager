@@ -42,7 +42,7 @@ const App = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#1c1c1c]">
+    <div className="min-h-screen bg-gray-50">
       {!user ? <Login handleLogin={handleLogin} /> : null}
       {user === "admin" ? (
         <AdminDashboard changeUser={setUser} />
